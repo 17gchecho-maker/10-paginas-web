@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    background-color: #f3e8ff;
+    /* Un tono morado claro amigable */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Diseño para PC (Desktop) */
+.content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.image-box {
+    flex: 1;
+    background-color: #d8b4fe;
+    /* Fondo morado para el ícono */
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    /* Para que ocupe el mismo alto que el texto */
+}
+
+.pdf-icon {
+    width: 150px;
+    height: auto;
+    color: white;
+    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.2));
+}
+
+.text-box {
+    flex: 1.2;
+    padding: 50px;
+    text-align: left;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #7e22ce;
+    /* Tono morado oscuro para el título */
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #9333ea;
+    /* Color morado principal para el botón */
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(147, 51, 234, 0.4);
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #7e22ce;
+    /* Tono más oscuro al pasar el cursor */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(126, 34, 206, 0.6);
+}
+
+/* Diseño para Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        /* Cambia a una columna apilada */
+    }
+
+    .image-box {
+        width: 100%;
+        padding: 40px;
+    }
+
+    .text-box {
+        width: 100%;
+        padding: 40px;
+        text-align: center;
+        /* Centramos el texto en tablet */
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Diseño para Celular (Mobile) (max-width: 480px) */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+        /* Menos espacio exterior */
+    }
+
+    .container {
+        border-radius: 15px;
+    }
+
+    .image-box {
+        padding: 30px;
+    }
+
+    .pdf-icon {
+        width: 100px;
+        /* Ícono más pequeño para celular */
+    }
+
+    .text-box {
+        padding: 25px 20px;
+        /* Menos espacio interior */
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1.05rem;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        padding: 14px 20px;
+        font-size: 1.1rem;
+        width: 100%;
+        /* Botón ocupa todo el ancho en celular */
+        display: block;
+        /* Asegura que el botón tome el ancho completo */
+    }
+}
